@@ -1,0 +1,60 @@
+//
+// !!! WARNING !!! AUTO-GENERATED FILE!
+// PLEASE DO NOT MODIFY IT AND USE "platformio.ini":
+// https://docs.platformio.org/page/projectconf/section_env_build.html#build-flags
+//
+{
+    "configurations": [
+        {
+            "name": "PlatformIO",
+            "includePath": [
+                "D:/platform-ch32v-develop/platform-ch32v-develop/examples/blinky-arduino-ch32v003/include",
+                "D:/platform-ch32v-develop/platform-ch32v-develop/examples/blinky-arduino-ch32v003/src",
+                "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Core/ch32v00Xx",
+                "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Peripheral/ch32v00Xx/inc",
+                "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Peripheral/ch32v00Xx/src",
+                "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Startup",
+                "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/System/ch32v00Xx",
+                "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Debug/ch32v00Xx",
+                ""
+            ],
+            "browse": {
+                "limitSymbolsToIncludedHeaders": true,
+                "path": [
+                    "D:/platform-ch32v-develop/platform-ch32v-develop/examples/blinky-arduino-ch32v003/include",
+                    "D:/platform-ch32v-develop/platform-ch32v-develop/examples/blinky-arduino-ch32v003/src",
+                    "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Core/ch32v00Xx",
+                    "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Peripheral/ch32v00Xx/inc",
+                    "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Peripheral/ch32v00Xx/src",
+                    "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Startup",
+                    "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/System/ch32v00Xx",
+                    "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Debug/ch32v00Xx",
+                    ""
+                ]
+            },
+            "defines": [
+                "PLATFORMIO=60118",
+                "CH32V006F4",
+                "CH32V00X",
+                "CH32V00x",
+                "CH32V006",
+                "CH32V00Xx",
+                "SYSCLK_FREQ_48MHz_HSI=48000000",
+                "SYSCLK_FREQ_48MHZ_HSI=48000000",
+                "__PIO_CPP_SUPPORT__",
+                ""
+            ],
+            "cStandard": "gnu99",
+            "cppStandard": "gnu++17",
+            "compilerPath": "C:/Users/Frank/.platformio/packages/toolchain-riscv/bin/riscv-wch-elf-gcc.exe",
+            "compilerArgs": [
+                "-msmall-data-limit=0",
+                "-msave-restore",
+                "-march=rv32ec_zmmul_xw",
+                "-mabi=ilp32e",
+                ""
+            ]
+        }
+    ],
+    "version": 4
+}
