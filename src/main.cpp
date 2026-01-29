@@ -1,5 +1,5 @@
 /*
- * CH32V006F4P6 WS2812C - Mit Helligkeitssteuerung
+ * CH32V006F4P6 WS2812C - With Brightness Control
  */
 
 #if defined(CH32V003)
@@ -21,10 +21,10 @@
 #include "debug.h"
 
 /* -------------------------------------------------------------------------- */
-/* HELLIGKEIT HIER EINSTELLEN (0-255) */
+/* BRIGHTNESS SETTING (0-255) */
 /* -------------------------------------------------------------------------- */
-#define BRIGHTNESS 20   // Standard-Helligkeit (20 = ca. 8% von max)
-                        // Werte: 10=sehr dunkel, 20=angenehm, 50=mittel, 255=maximum
+#define BRIGHTNESS 20   // Standard brightness (20 = approx 8% of max)
+                        // Values: 10=very dark, 20=comfortable, 50=medium, 255=maximum
 /* -------------------------------------------------------------------------- */
 
 void show_chip_info(void) {
@@ -211,7 +211,7 @@ static void ws2812c_send_color(uint8_t r, uint8_t g, uint8_t b) {
     __set_MSTATUS(mstatus);
 }
 
-/* Setzt alle LEDs mit Helligkeitsanpassung */
+/* Sets all LEDs with brightness adjustment */
 static void ws2812c_set_all(uint8_t r, uint8_t g, uint8_t b, uint8_t brightness) {
     uint8_t r_scaled = scale_brightness(r, brightness);
     uint8_t g_scaled = scale_brightness(g, brightness);
@@ -223,7 +223,7 @@ static void ws2812c_set_all(uint8_t r, uint8_t g, uint8_t b, uint8_t brightness)
     Delay_Us(60);
 }
 
-/* Einfache Set-Funktion ohne Brightness-Parameter (nutzt BRIGHTNESS) */
+/* Simple set function without brightness parameter (uses BRIGHTNESS) */
 static void ws2812c_set_color(uint8_t r, uint8_t g, uint8_t b) {
     ws2812c_set_all(r, g, b, BRIGHTNESS);
 }
