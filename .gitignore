@@ -1,0 +1,28 @@
+# PlatformIO
+.pio/
+.platformio/
+*.a
+*.o
+*.elf
+*.bin
+*.lst
+
+# Build artifacts
+build/
+dist/
+*.pyc
+__pycache__/
+
+# IDE
+.vscode/.gitignore
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+lib_deps/
