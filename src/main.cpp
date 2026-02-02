@@ -19,6 +19,7 @@
 #endif
 #include <stdio.h>
 #include "debug.h"
+#include "switch_input.h"
 
 /* -------------------------------------------------------------------------- */
 /* BRIGHTNESS SETTING (0-255) */
@@ -60,8 +61,10 @@ void show_menu(void) {
     printf("  'b' - Set BLUE\r\n");
     printf("  'o' - Turn OFF\r\n");
     printf("  'x' - Read Accelerometer (LIS2DH12)\r\n");
+    printf("  'c' - Switch Test (PC7)\r\n");
     printf("========================================\r\n");
     printf("Current Brightness: %d/255\r\n", BRIGHTNESS);
+    printf("Note: Switch on PC7 with Pull-Up\r\n");
     printf("========================================\r\n");
     printf("Enter command > ");
 }
@@ -813,6 +816,12 @@ void process_command(char cmd) {
             fflush(stdout);
             break;
             
+        case 'c':
+        case 'C':
+            Switch_Test();
+            fflush(stdout);
+            break;
+            
         default:
             if(cmd >= 0x20 && cmd < 0x7F) {
                 printf("Unknown command. Type 'h' for help.\r\n");
@@ -860,6 +869,7 @@ int main(void) {
     Delay_Init();
     USART_Full_Init(115200);
     I2C_Init_Custom();  // Initialize I2C for accelerometer
+    Switch_Init();      // Initialize Switch on PC3
     Delay_Ms(1000);
     
     printf("\r\n\r\n");

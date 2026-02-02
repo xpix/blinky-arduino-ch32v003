@@ -15,6 +15,8 @@
                 "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Startup",
                 "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/System/ch32v00Xx",
                 "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Debug/ch32v00Xx",
+                "D:/platform-ch32v-develop/platform-ch32v-develop/examples/blinky-arduino-ch32v003/lib/switch_input/include",
+                "D:/platform-ch32v-develop/platform-ch32v-develop/examples/blinky-arduino-ch32v003/lib/switch_input/src",
                 ""
             ],
             "browse": {
@@ -27,6 +29,8 @@
                     "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Startup",
                     "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/System/ch32v00Xx",
                     "C:/Users/Frank/.platformio/packages/framework-wch-noneos-sdk/Debug/ch32v00Xx",
+                    "D:/platform-ch32v-develop/platform-ch32v-develop/examples/blinky-arduino-ch32v003/lib/switch_input/include",
+                    "D:/platform-ch32v-develop/platform-ch32v-develop/examples/blinky-arduino-ch32v003/lib/switch_input/src",
                     ""
                 ]
             },
